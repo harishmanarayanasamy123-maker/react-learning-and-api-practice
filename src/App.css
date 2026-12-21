@@ -1,1 +1,235 @@
 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f8eadb;
+  color: #754b35;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 25px;
+  background: repeating-linear-gradient(
+    135deg,
+    #f8eadb,
+    #f8eadb 20px,
+    #f5e3d1 20px,
+    #f5e3d1 21px
+  );
+}
+
+.header {
+  text-align: center;
+  padding: 30px 10px;
+}
+
+.header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.header p,
+.description {
+  color: #98735c;
+  margin-top: 8px;
+}
+
+.navigation {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin: 20px auto;
+  max-width: 1000px;
+}
+
+.navigation button {
+  border: none;
+  background: #fffaf4;
+  color: #754b35;
+  padding: 12px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.navigation button:hover,
+.navigation button.active {
+  background: #a66c4b;
+  color: white;
+}
+
+.main-container {
+  max-width: 1100px;
+  margin: 25px auto;
+}
+
+.section-card {
+  background: #fffaf4;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(100, 60, 30, 0.1);
+}
+
+.section-card h2 {
+  margin-bottom: 10px;
+}
+
+.registration-form,
+.api-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 600px;
+  margin-top: 25px;
+}
+
+label {
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddc2ac;
+  border-radius: 9px;
+  background: white;
+  color: #754b35;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid #c38b68;
+  border-color: #a66c4b;
+}
+
+.primary-btn {
+  background: #a66c4b;
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.primary-btn:hover {
+  background: #805137;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(230px, 1fr)
+  );
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.post-card {
+  background: #fff3e7;
+  border: 1px solid #ecd4bf;
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.post-card h3 {
+  font-size: 17px;
+  text-transform: capitalize;
+}
+
+.post-card p {
+  color: #896c58;
+  line-height: 1.5;
+}
+
+.post-id {
+  background: #ead1bd;
+  color: #754b35;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  width: fit-content;
+}
+
+.delete-btn {
+  background: #b64e43;
+  color: white;
+  border: none;
+  padding: 11px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: auto;
+}
+
+.delete-btn:hover {
+  background: #91392f;
+}
+
+.success-message {
+  background: #e1f3df;
+  color: #316b35;
+  padding: 14px;
+  border-radius: 9px;
+  margin-top: 18px;
+}
+
+.error-message {
+  background: #ffe2df;
+  color: #a52e27;
+  padding: 14px;
+  border-radius: 9px;
+  margin-top: 18px;
+}
+
+.update-form {
+  padding: 20px;
+  background: #fff3e7;
+  border-radius: 12px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #98735c;
+}
+
+@media (max-width: 600px) {
+  .app {
+    padding: 12px;
+  }
+
+  .header h1 {
+    font-size: 25px;
+  }
+
+  .section-card {
+    padding: 18px;
+  }
+
+  .navigation button {
+    padding: 10px 13px;
+  }
+}
+
